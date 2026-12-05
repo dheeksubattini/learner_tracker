@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learner Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="authPage" class="center">
+  <div class="box">
+    <div class="art"><p>Learn • Track • Achieve</p><div class="big">🎓📚</div><h2>Learner Tracker</h2><p>Your Learning Journey, Our Priority 💜</p></div>
+    <form id="authForm" class="auth">
+      <h2 id="authTitle"></h2>
+      <input id="name" placeholder="👤 Full Name" aria-label="Full Name">
+      <input id="email" type="email" placeholder="✉️ Email Address" aria-label="Email" required>
+      <input id="pass" type="password" placeholder="🔒 Password (min 6)" aria-label="Password" minlength="6" required>
+      <label><input type="checkbox" id="show" style="width:auto"> Show password</label>
+      <div class="err" id="err"></div>
+      <button id="authBtn"></button>
+      <p><span id="swText"></span> <a id="sw"></a></p>
+    </form>
+  </div>
+</div>
+
+<div id="app" hidden>
+  <nav>
+    <h3>🎓 Learner Tracker</h3>
+    <button data-page="dashboard">🏠 Dashboard</button>
+    <button data-page="add">➕ Add Task</button>
+    <button data-page="tasks">📋 My Tasks</button>
+    <button data-page="progress">📊 Progress</button>
+    <button data-page="profile">👤 Profile</button>
+    <button id="logout">🚪 Logout</button>
+  </nav>
+  <main id="view"></main>
+</div>
+
+<div id="bye" class="center" hidden>
+  <div class="card" style="text-align:center">
+    <div class="big">🎓✅</div>
+    <h2>You have logged out successfully!</h2>
+    <p class="sub">Keep Learning... See you soon! 💜</p>
+    <button id="again">Login Again</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
